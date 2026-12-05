@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="792ad146-47d3-465e-a5b4-198fa64fd5ff" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mk3gM4ys4CAK1NJUQFL3oTl9dY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "E:/Full-Stack/Course Back-end/code/projects/social-app/src/app/auth",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "settings.typescriptcompiler",
+    "ts.external.directory.path": "D:\\webStorm\\New folder\\WebStorm 2026.1.4\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\auth" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\comment" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\post" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\modules\user" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\modules\post" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\user\model" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\user\service" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\user\repo" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\user\controller" />
+      <recent name="E:\Full-Stack\Course Back-end\code\projects\social-app\src\app\post\service" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.26222.58" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="792ad146-47d3-465e-a5b4-198fa64fd5ff" name="Changes" comment="" />
+      <created>1795880850952</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795880850952</updated>
+      <workItem from="1795880853260" duration="3646000" />
+      <workItem from="1796033044661" duration="4940000" />
+      <workItem from="1796043224167" duration="1982000" />
+      <workItem from="1796045401743" duration="15464000" />
+      <workItem from="1796120444881" duration="1199000" />
+      <workItem from="1796213126104" duration="8935000" />
+      <workItem from="1796373970250" duration="2449000" />
+      <workItem from="1796492741683" duration="10835000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
+</project>
